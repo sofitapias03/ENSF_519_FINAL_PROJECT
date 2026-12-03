@@ -28,17 +28,19 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-### 4. Download the dataset
-
-```bash
-python Scripts/download_dataset.py
-```
-
 The Garbage Classification V2 dataset will be downloaded using KaggleHub and stored in a local cache. If the dataset has already been downloaded, the cached version will be reused.
 
-### 5. Run the notebook
+### 4. Run the notebook
 
-1. Open `notebooks/recycling_classification.ipynb` in VS Code.
+1. Open `notebooks/scratch_cnn.ipynb` or `notebooks/resnet_adaption.ipynb`  in VS Code.
 2. Click **Select Kernel** in the top-right corner.
 3. Select the `.venv` Python environment.
 4. Run the notebook cells.
+
+## AI Use Statement
+
+Generative AI tools were used to support project development by providing
+implementation suggestions, assisting with debugging and troubleshooting,
+and improving documentation. All AI-generated suggestions were reviewed
+by team members for accuracy, relevance, and suitability before being
+incorporated into the project. 
